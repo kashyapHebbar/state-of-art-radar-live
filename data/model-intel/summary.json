@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-06-18T12:58:01.046522Z",
+  "source_mode": "seeded-prototype",
+  "headline": "A connector-ready radar for tracking new AI models, rankings, and fit.",
+  "model_count": 113,
+  "provider_count": 25,
+  "top_performers": [
+    {
+      "rank": 1,
+      "model_id": "openai-gpt-5-5-pro",
+      "name": "GPT-5.5 Pro",
+      "provider": "OpenAI",
+      "metric": "performance",
+      "value": 100.0,
+      "badge": "Frontier"
+    },
+    {
+      "rank": 2,
+      "model_id": "anthropic-claude-fable-5",
+      "name": "Claude Fable 5",
+      "provider": "Anthropic",
+      "metric": "performance",
+      "value": 100.0,
+      "badge": "Frontier"
+    },
+    {
+      "rank": 3,
+      "model_id": "openai-gpt-5-5",
+      "name": "GPT-5.5",
+      "provider": "OpenAI",
+      "metric": "performance",
+      "value": 99.0,
+      "badge": "Frontier"
+    },
+    {
+      "rank": 4,
+      "model_id": "openai-gpt-5-4-pro",
+      "name": "GPT-5.4 Pro",
+      "provider": "OpenAI",
+      "metric": "performance",
+      "value": 98.0,
+      "badge": "Frontier"
+    },
+    {
+      "rank": 5,
+      "model_id": "anthropic-claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "provider": "Anthropic",
+      "metric": "performance",
+      "value": 98.0,
+      "badge": "Frontier"
+    }
+  ],
+  "efficiency_frontier": [
+    {
+      "rank": 1,
+      "model_id": "liquid-lfm2-1-2b",
+      "name": "LFM2 1.2B",
+      "provider": "Liquid AI",
+      "metric": "efficiency",
+      "value": 100.0,
+      "badge": "Fast/value"
+    },
+    {
+      "rank": 2,
+      "model_id": "google-gemini-3-1-flash-lite",
+      "name": "Gemini 3.1 Flash-Lite",
+      "provider": "Google",
+      "metric": "efficiency",
+      "value": 99.0,
+      "badge": "Fast/value"
+    },
+    {
+      "rank": 3,
+      "model_id": "google-gemini-2-5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "metric": "efficiency",
+      "value": 99.0,
+      "badge": "Fast/value"
+    },
+    {
+      "rank": 4,
+      "model_id": "google-gemini-1-5-flash-8b",
+      "name": "Gemini 1.5 Flash-8B",
+      "provider": "Google",
+      "metric": "efficiency",
+      "value": 99.0,
+      "badge": "Fast/value"
+    },
+    {
+      "rank": 5,
+      "model_id": "amazon-nova-micro",
+      "name": "Nova Micro",
+      "provider": "Amazon",
+      "metric": "efficiency",
+      "value": 99.0,
+      "badge": "Fast/value"
+    }
+  ],
+  "freshest_models": [
+    {
+      "rank": 1,
+      "model_id": "anthropic-claude-fable-5",
+      "name": "Claude Fable 5",
+      "provider": "Anthropic",
+      "metric": "freshness",
+      "value": 100.0,
+      "badge": "New signal"
+    },
+    {
+      "rank": 2,
+      "model_id": "google-gemini-3-5-flash",
+      "name": "Gemini 3.5 Flash",
+      "provider": "Google",
+      "metric": "freshness",
+      "value": 100.0,
+      "badge": "New signal"
+    },
+    {
+      "rank": 3,
+      "model_id": "openai-gpt-5-5",
+      "name": "GPT-5.5",
+      "provider": "OpenAI",
+      "metric": "freshness",
+      "value": 99.0,
+      "badge": "New signal"
+    },
+    {
+      "rank": 4,
+      "model_id": "openai-gpt-5-5-pro",
+      "name": "GPT-5.5 Pro",
+      "provider": "OpenAI",
+      "metric": "freshness",
+      "value": 99.0,
+      "badge": "New signal"
+    },
+    {
+      "rank": 5,
+      "model_id": "anthropic-claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "provider": "Anthropic",
+      "metric": "freshness",
+      "value": 98.0,
+      "badge": "New signal"
+    }
+  ],
+  "value_leaders": [
+    {
+      "rank": 1,
+      "model_id": "google-gemini-2-5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "metric": "value",
+      "value": 98.0,
+      "badge": "Value"
+    },
+    {
+      "rank": 2,
+      "model_id": "google-gemini-3-1-flash-lite",
+      "name": "Gemini 3.1 Flash-Lite",
+      "provider": "Google",
+      "metric": "value",
+      "value": 97.0,
+      "badge": "Value"
+    },
+    {
+      "rank": 3,
+      "model_id": "openai-gpt-4-1-nano",
+      "name": "GPT-4.1 Nano",
+      "provider": "OpenAI",
+      "metric": "value",
+      "value": 97.0,
+      "badge": "Value"
+    },
+    {
+      "rank": 4,
+      "model_id": "qwen-qwen3-30b-a3b",
+      "name": "Qwen3 30B-A3B",
+      "provider": "Alibaba",
+      "metric": "value",
+      "value": 97.0,
+      "badge": "Value"
+    },
+    {
+      "rank": 5,
+      "model_id": "google-gemini-2-5-flash",
+      "name": "Gemini 2.5 Flash",
+      "provider": "Google",
+      "metric": "value",
+      "value": 96.0,
+      "badge": "Value"
+    }
+  ],
+  "launch_signals": [
+    {
+      "title": "Open-weight reasoning keeps compressing the frontier gap",
+      "category": "open ecosystem",
+      "observed_at": "2026-06-17",
+      "impact": "Procurement and engineering teams should re-check hosted vs self-hosted costs.",
+      "models": [
+        "DeepSeek-R1",
+        "Qwen3 235B-A22B",
+        "Llama 4 Maverick"
+      ],
+      "confidence": "high",
+      "source": "Hugging Face leaderboard and model metadata connectors"
+    },
+    {
+      "title": "Long-context is becoming a default buying criterion",
+      "category": "enterprise workflow",
+      "observed_at": "2026-06-16",
+      "impact": "Document-heavy use cases need context quality checks, not only context size.",
+      "models": [
+        "GPT-4.1",
+        "Gemini 2.5 Pro",
+        "Llama 4 Maverick"
+      ],
+      "confidence": "medium",
+      "source": "Provider release feeds and benchmark metadata"
+    },
+    {
+      "title": "Human-preference rankings remain a separate signal",
+      "category": "evaluation",
+      "observed_at": "2026-06-15",
+      "impact": "Static benchmark wins do not always map to product UX wins.",
+      "models": [
+        "Claude Opus 4",
+        "Gemini 2.5 Pro",
+        "GPT-4.1"
+      ],
+      "confidence": "high",
+      "source": "Arena / LMArena pairwise human-preference methodology"
+    }
+  ],
+  "unique_lenses": [
+    {
+      "name": "Fit score",
+      "signal": "Ranks by the job to be done, not one generic leaderboard.",
+      "why_it_matters": "A coding assistant, research analyst, and support bot need different tradeoffs across cost, speed, context, and reasoning."
+    },
+    {
+      "name": "Efficiency frontier",
+      "signal": "Shows models that offer strong capability without frontier pricing.",
+      "why_it_matters": "Teams can ship faster when they know which models are good enough for high-volume production paths."
+    },
+    {
+      "name": "Trust lens",
+      "signal": "Separates verified benchmark data, open metadata, and claims.",
+      "why_it_matters": "Model launches move quickly; source quality matters as much as the score."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hugging Face benchmark leaderboard API",
+      "kind": "benchmark",
+      "refresh_cadence": "daily or on benchmark update",
+      "status": "connector-ready",
+      "url": "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "notes": "Official benchmark datasets expose ranked model scores and a multi-benchmark OpenEvals aggregate."
+    },
+    {
+      "name": "Arena / LMArena human-preference rankings",
+      "kind": "preference",
+      "refresh_cadence": "daily snapshot",
+      "status": "connector-ready",
+      "url": "https://arena.ai/?leaderboard",
+      "notes": "Use only as a live human-preference signal alongside benchmark, pricing, license, and product-fit data."
+    },
+    {
+      "name": "OpenRouter rankings and model catalog",
+      "kind": "metadata",
+      "refresh_cadence": "daily usage snapshot",
+      "status": "connector-ready",
+      "url": "https://openrouter.ai/rankings",
+      "notes": "Useful for real usage share, provider availability, tool-call usage, and market movement once connected."
+    },
+    {
+      "name": "Artificial Analysis model metrics",
+      "kind": "benchmark",
+      "refresh_cadence": "daily or on metric update",
+      "status": "connector-ready",
+      "url": "https://artificialanalysis.ai/models",
+      "notes": "Independent model comparisons across intelligence, speed, latency, price, context window, coding, and agentic indexes."
+    },
+    {
+      "name": "Provider release and pricing feeds",
+      "kind": "metadata",
+      "refresh_cadence": "daily crawl",
+      "status": "seeded",
+      "url": "https://huggingface.co/docs/hub/api",
+      "notes": "Normalize context windows, prices, modalities, licenses, and release dates."
+    },
+    {
+      "name": "Internal fit rubric",
+      "kind": "internal",
+      "refresh_cadence": "on every ingestion",
+      "status": "live-ready",
+      "url": "/model-intel/summary",
+      "notes": "Adds our product-specific score for task fit, value, trust, and freshness."
+    }
+  ]
+}

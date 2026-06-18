@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="radar-static-build" content="true" />
+    <title>State of Art Radar</title>
+    <link rel="stylesheet" href="./styles.css?v=future-polish-1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html" aria-label="State of Art Radar home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>State of Art Radar</span>
+        </a>
+
+        <label class="nav-search" aria-label="Search models">
+          <span aria-hidden="true">/</span>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="Search models" />
+        </label>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#pulse">Pulse</a>
+          <a href="#leaderboard">Rankings</a>
+          <a href="#intel">Intel</a>
+          <a href="#decision">Decision</a>
+          <a href="#categories">Categories</a>
+          <a href="#signals">Signals</a>
+          <a href="./data/model-intel/summary.json">API</a>
+        </nav>
+      </header>
+
+      <main class="page">
+        <section class="hero launch-hero" aria-labelledby="page-title">
+          <p class="eyebrow">Model intelligence</p>
+          <div class="hero-grid">
+            <div>
+              <h1 id="page-title">AI Model Decision Intelligence</h1>
+              <p id="headlineText">
+                Based on benchmark snapshots, model metadata, launch signals, and a product-fit
+                rubric for picking what to use next.
+              </p>
+              <div class="hero-actions" aria-label="Primary dashboard shortcuts">
+                <a href="#decision">Decision studio</a>
+                <a href="#intel">Live AI radar</a>
+                <a href="#leaderboard">Model rankings</a>
+              </div>
+            </div>
+            <div class="hero-meta" aria-label="Dataset status">
+              <span id="sourceMode">Loading</span>
+              <strong id="generatedAt">--</strong>
+              <div class="hero-signal-stack" aria-label="Live radar status">
+                <span><b id="heroFrontierCount">--</b> frontier</span>
+                <span><b id="heroOpenCount">--</b> open</span>
+                <span><b id="heroSourceCount">--</b> sources</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="snapshot-row" aria-label="Ranking snapshot">
+          <span><strong id="modelCount">--</strong> models</span>
+          <span><strong id="providerCount">--</strong> providers</span>
+          <span><strong id="signalCount">--</strong> signals</span>
+          <span><strong id="openShare">--</strong> open-weight</span>
+        </div>
+
+        <section class="command-panel" id="pulse" aria-labelledby="pulse-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AI command center</p>
+              <h2 id="pulse-title">Signals, routes, and watchlist</h2>
+              <p>Market movement, model routing, launch timing, and risk cues in one scan.</p>
+            </div>
+            <span class="data-note">Live pulse</span>
+          </div>
+
+          <div class="radar-ticker" id="radarTicker" aria-label="Live AI signal ticker"></div>
+
+          <div class="command-grid">
+            <section class="command-card market-card" aria-labelledby="market-pulse-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Market pulse</p>
+                <h3 id="market-pulse-title">Where the field is moving</h3>
+              </div>
+              <div class="market-pulse" id="marketPulse"></div>
+            </section>
+
+            <section class="command-card route-card" aria-labelledby="route-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Routing planner</p>
+                <h3 id="route-title">Premium, default, budget</h3>
+              </div>
+              <div class="route-plan" id="routePlan"></div>
+            </section>
+
+            <section class="command-card watch-card" aria-labelledby="watch-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Watchlist</p>
+                <h3 id="watch-title">Next moves to track</h3>
+              </div>
+              <div class="watchlist" id="watchlistPanel"></div>
+            </section>
+          </div>
+
+          <section class="timeline-card" aria-labelledby="timeline-title">
+            <div class="suite-card-heading">
+              <p class="eyebrow">Release timeline</p>
+              <h3 id="timeline-title">Recent model and signal movement</h3>
+            </div>
+            <div class="release-timeline" id="releaseTimeline"></div>
+          </section>
+        </section>
+
+        <section class="chart-panel" aria-labelledby="top-models-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Top models</p>
+              <h2 id="top-models-title">Current leaderboard momentum</h2>
+              <p>Composite score from performance, value, freshness, and source-trust signals.</p>
+            </div>
+            <span class="data-note">Prototype snapshot</span>
+          </div>
+          <div class="usage-chart" id="usageChart" aria-label="Weekly model ranking chart"></div>
+        </section>
+
+        <section class="intel-panel" id="intel" aria-labelledby="intel-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AI world radar</p>
+              <h2 id="intel-title">News, papers, and provider launches</h2>
+              <p id="intelHeadline">
+                Live signals from community discussion, research metadata, and official feeds.
+              </p>
+            </div>
+            <span class="data-note" id="intelMode">Loading</span>
+          </div>
+
+          <div class="intel-stats" aria-label="AI intelligence feed snapshot">
+            <span><strong id="intelNewsCount">--</strong> HN stories</span>
+            <span><strong id="intelPaperCount">--</strong> papers</span>
+            <span><strong id="intelProviderCount">--</strong> provider updates</span>
+            <span><strong id="intelUpdated">--</strong></span>
+          </div>
+
+          <div class="intel-grid">
+            <section class="intel-column" aria-labelledby="news-title">
+              <div class="intel-column-heading">
+                <p class="eyebrow">Community signal</p>
+                <h3 id="news-title">Trending AI discussions</h3>
+              </div>
+              <div class="intel-list" id="newsList"></div>
+            </section>
+
+            <section class="intel-column" aria-labelledby="papers-title">
+              <div class="intel-column-heading">
+                <p class="eyebrow">Research signal</p>
+                <h3 id="papers-title">Fresh papers to watch</h3>
+              </div>
+              <div class="intel-list" id="papersList"></div>
+            </section>
+          </div>
+
+          <section class="provider-strip" aria-labelledby="provider-title">
+            <div>
+              <p class="eyebrow">Official feeds</p>
+              <h3 id="provider-title">Provider release watch</h3>
+            </div>
+            <div id="providerList" class="provider-list"></div>
+          </section>
+
+          <div class="feed-health" id="feedHealth" aria-label="Source health"></div>
+        </section>
+
+        <section class="decision-panel" id="decision" aria-labelledby="decision-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Decision intelligence</p>
+              <h2 id="decision-title">From leaderboard to model strategy</h2>
+              <p>
+                A single surface for model picks, cost, alerts, trust, papers, agent fit, open
+                models, and the competitor lenses users already compare.
+              </p>
+            </div>
+            <span class="data-note">Decision suite</span>
+          </div>
+
+          <div class="decision-controls" aria-label="Decision inputs">
+            <label>
+              <span>Use case</span>
+              <select id="decisionUseCase">
+                <option value="coding-agent">Coding agent</option>
+                <option value="research">Research synthesis</option>
+                <option value="high-volume">High-volume app</option>
+                <option value="multimodal">Multimodal product</option>
+                <option value="open-stack">Open-weight stack</option>
+                <option value="enterprise-rag">Enterprise RAG</option>
+              </select>
+            </label>
+            <label>
+              <span>Requests/month</span>
+              <input id="monthlyRequests" type="number" min="1" step="1000" value="100000" />
+            </label>
+            <label>
+              <span>Input tokens</span>
+              <input id="inputTokens" type="number" min="0" step="100" value="1200" />
+            </label>
+            <label>
+              <span>Output tokens</span>
+              <input id="outputTokens" type="number" min="0" step="100" value="500" />
+            </label>
+          </div>
+
+          <div class="decision-grid">
+            <section class="suite-card recommendation-card" aria-labelledby="recommendation-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Model Decision Studio</p>
+                <h3 id="recommendation-title">Best fit right now</h3>
+              </div>
+              <div id="decisionRecommendation"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="cost-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Cost + latency simulator</p>
+                <h3 id="cost-title">Monthly production shape</h3>
+              </div>
+              <div id="costSimulator" class="cost-simulator"></div>
+            </section>
+          </div>
+
+          <div class="decision-lab-grid">
+            <section class="suite-card compare-card" aria-labelledby="compare-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Model compare lab</p>
+                <h3 id="compare-title">Top candidates side by side</h3>
+              </div>
+              <div id="modelCompareLab" class="model-compare-lab"></div>
+            </section>
+
+            <section class="suite-card risk-card" aria-labelledby="risk-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Deployment risk radar</p>
+                <h3 id="risk-title">What needs review before production</h3>
+              </div>
+              <div id="riskRadar" class="risk-radar"></div>
+            </section>
+          </div>
+
+          <div class="suite-grid">
+            <section class="suite-card strategy-card" aria-labelledby="disagreement-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Benchmark disagreement radar</p>
+                <h3 id="disagreement-title">Where scores need a second look</h3>
+              </div>
+              <div id="benchmarkDisagreement" class="disagreement-list"></div>
+            </section>
+
+            <section class="suite-card strategy-card" aria-labelledby="lifecycle-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Model lifecycle monitor</p>
+                <h3 id="lifecycle-title">New, stable, and legacy lanes</h3>
+              </div>
+              <div id="lifecycleMonitor" class="lifecycle-grid"></div>
+            </section>
+
+            <section class="suite-card strategy-card provider-coverage-card" aria-labelledby="provider-coverage-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Provider coverage matrix</p>
+                <h3 id="provider-coverage-title">Who has depth, evidence, and range</h3>
+              </div>
+              <div id="providerCoverage" class="provider-matrix"></div>
+            </section>
+
+            <section class="suite-card strategy-card" aria-labelledby="eval-pack-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Eval pack builder</p>
+                <h3 id="eval-pack-title">Tests to run before switching models</h3>
+              </div>
+              <div id="evalPackBuilder" class="eval-pack"></div>
+            </section>
+
+            <section class="suite-card strategy-card router-policy-card" aria-labelledby="router-policy-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Router policy generator</p>
+                <h3 id="router-policy-title">Production routing rules</h3>
+              </div>
+              <div id="routerPolicy" class="policy-list"></div>
+            </section>
+
+            <section class="suite-card strategy-card model-profile-card" id="model-detail-page" aria-labelledby="model-profile-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Model detail page</p>
+                <h3 id="model-profile-title">Selected model deep profile</h3>
+              </div>
+              <div id="modelProfilePage" class="model-profile-page"></div>
+            </section>
+
+            <section class="suite-card strategy-card" aria-labelledby="provider-profile-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Provider profiles</p>
+                <h3 id="provider-profile-title">Families, strategy, and best fit</h3>
+              </div>
+              <div id="providerProfiles" class="provider-profiles"></div>
+            </section>
+
+            <section class="suite-card strategy-card" aria-labelledby="community-stack-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Community layer</p>
+                <h3 id="community-stack-title">Stacks people would publish</h3>
+              </div>
+              <div id="communityStacks" class="community-stacks"></div>
+            </section>
+
+            <section class="suite-card strategy-card" aria-labelledby="widget-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">API + widgets</p>
+                <h3 id="widget-title">Embeddable intelligence blocks</h3>
+              </div>
+              <div id="widgetGallery" class="widget-gallery"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="brief-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Weekly AI brief</p>
+                <h3 id="brief-title">What moved this week</h3>
+              </div>
+              <div id="weeklyBrief" class="brief-grid"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="graph-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">AI Event Graph</p>
+                <h3 id="graph-title">Signals connected</h3>
+              </div>
+              <div id="eventGraph" class="event-graph"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="paper-product-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Paper-to-product radar</p>
+                <h3 id="paper-product-title">Research moving toward use</h3>
+              </div>
+              <div id="paperProductRadar" class="paper-product-grid"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="trust-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Trust score ledger</p>
+                <h3 id="trust-title">Source quality and freshness</h3>
+              </div>
+              <div id="trustLedger" class="trust-list"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="alerts-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Model change alerts</p>
+                <h3 id="alerts-title">Launches and drift to watch</h3>
+              </div>
+              <div id="alertsList" class="alert-list"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="agent-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Agent leaderboard</p>
+                <h3 id="agent-title">Best model by workflow</h3>
+              </div>
+              <div id="agentLeaderboard" class="agent-grid"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="open-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Open-source model watch</p>
+                <h3 id="open-title">Weights, value, control</h3>
+              </div>
+              <div id="openWatch" class="open-watch-grid"></div>
+            </section>
+
+            <section class="suite-card" aria-labelledby="stack-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">AI stack directory</p>
+                <h3 id="stack-title">Where the ecosystem plugs in</h3>
+              </div>
+              <div id="stackDirectory" class="stack-grid"></div>
+            </section>
+
+            <section class="suite-card competitor-card" aria-labelledby="competitor-title">
+              <div class="suite-card-heading">
+                <p class="eyebrow">Competitive map</p>
+                <h3 id="competitor-title">What others cover, what we combine</h3>
+              </div>
+              <div id="competitorGrid" class="competitor-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="rankings-shell" id="leaderboard" aria-label="Model rankings">
+          <div class="rankings-toolbar">
+            <div>
+              <p class="eyebrow">LLM leaderboard</p>
+              <h2>Rankings by use case</h2>
+            </div>
+
+            <div class="toolbar-controls">
+              <div class="segmented" id="capabilityTabs" aria-label="Capability filters">
+                <button class="active" type="button" data-capability="all">All</button>
+                <button type="button" data-capability="reasoning">Reasoning</button>
+                <button type="button" data-capability="coding">Coding</button>
+                <button type="button" data-capability="multimodal">Images</button>
+                <button type="button" data-capability="open-weight">Open</button>
+              </div>
+              <label class="sort-control">
+                <span>Sort</span>
+                <select id="sortSelect">
+                  <option value="performance">Performance</option>
+                  <option value="efficiency">Efficiency</option>
+                  <option value="value">Value</option>
+                  <option value="freshness">Freshness</option>
+                  <option value="trust">Trust</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="rankings-grid">
+            <section class="leaderboard-panel" aria-labelledby="leaderboard-title">
+              <div class="table-heading">
+                <h3 id="leaderboard-title">Top models</h3>
+                <span id="resultCount">0 models</span>
+              </div>
+              <div class="table-header" aria-hidden="true">
+                <span>#</span>
+                <span>Model</span>
+                <span>Benchmarks</span>
+                <span>Context</span>
+                <span>Price</span>
+                <span>Score</span>
+              </div>
+              <div class="model-table" id="modelTable"></div>
+            </section>
+
+            <aside class="insight-rail" aria-label="Model insights">
+              <section class="detail-panel" aria-labelledby="detail-title">
+                <div class="rail-heading">
+                  <p class="eyebrow">Selected model</p>
+                  <h3 id="detail-title">Selection</h3>
+                  <span id="detailBadge">--</span>
+                </div>
+                <div id="modelDetail" class="model-detail"></div>
+              </section>
+
+              <section class="frontier-panel" aria-labelledby="frontier-title">
+                <div class="rail-heading compact">
+                  <p class="eyebrow">Frontier</p>
+                  <h3 id="frontier-title">Capability vs efficiency</h3>
+                </div>
+                <canvas id="frontierCanvas" aria-label="Capability versus efficiency chart"></canvas>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section class="lower-grid" id="categories" aria-label="Categories and signals">
+          <section class="category-panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Categories</p>
+                <h2>Where each model wins</h2>
+                <p>Category winners with runner-up context and the signals behind each pick.</p>
+              </div>
+            </div>
+            <div class="category-grid" id="categoryGrid"></div>
+          </section>
+
+          <section class="signals-panel" id="signals" aria-labelledby="signals-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Launch radar</p>
+                <h2 id="signals-title">Recent signals</h2>
+              </div>
+            </div>
+            <div id="signalsList" class="signals-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js?v=future-polish-1" defer></script>
+  </body>
+</html>

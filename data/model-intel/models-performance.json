@@ -1,0 +1,7362 @@
+[
+  {
+    "id": "openai-gpt-5-5-pro",
+    "name": "GPT-5.5 Pro",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2026-04-23",
+    "modality": "text+vision+tools",
+    "access": "api+chatgpt",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 30.0,
+    "output_price_per_million": 180.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "BrowseComp",
+        "category": "agentic",
+        "score": 90.1,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "FrontierMath Tier 1-3",
+        "category": "reasoning",
+        "score": 52.4,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "FrontierMath Tier 4",
+        "category": "reasoning",
+        "score": 39.6,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 91.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 100.0,
+    "efficiency_index": 45.0,
+    "freshness_index": 99.0,
+    "trust_index": 95.0,
+    "value_score": 58.0,
+    "best_for": [
+      "highest-accuracy research",
+      "frontier math",
+      "executive analysis"
+    ],
+    "spotlight": "GPT-5.5 Pro is a hosted API candidate for highest-accuracy research, frontier math.",
+    "source_urls": [
+      "https://openai.com/index/introducing-gpt-5-5/",
+      "https://developers.openai.com/api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-fable-5",
+    "name": "Claude Fable 5",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2026-06-09",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 10.0,
+    "output_price_per_million": 50.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 93.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 77.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 93.0,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 98.2,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 100.0,
+    "efficiency_index": 61.0,
+    "freshness_index": 100.0,
+    "trust_index": 92.0,
+    "value_score": 72.0,
+    "best_for": [
+      "demanding reasoning",
+      "long-horizon agents",
+      "frontier coding"
+    ],
+    "spotlight": "Claude Fable 5 is a hosted API candidate for demanding reasoning, long-horizon agents.",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5",
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-5-5",
+    "name": "GPT-5.5",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2026-04-23",
+    "modality": "text+vision+tools",
+    "access": "api+chatgpt+codex",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 5.0,
+    "output_price_per_million": 30.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Terminal-Bench 2.0",
+        "category": "coding",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-Bench Pro",
+        "category": "coding",
+        "score": 58.6,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "OSWorld-Verified",
+        "category": "agentic",
+        "score": 78.7,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 95.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 99.0,
+    "efficiency_index": 76.0,
+    "freshness_index": 99.0,
+    "trust_index": 95.0,
+    "value_score": 85.0,
+    "best_for": [
+      "agentic coding",
+      "computer-use workflows",
+      "scientific research"
+    ],
+    "spotlight": "GPT-5.5 is a hosted API candidate for agentic coding, computer-use workflows.",
+    "source_urls": [
+      "https://openai.com/index/introducing-gpt-5-5/",
+      "https://developers.openai.com/api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-5-4-pro",
+    "name": "GPT-5.4 Pro",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2026-03-05",
+    "modality": "text+vision+tools",
+    "access": "api+chatgpt",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 30.0,
+    "output_price_per_million": 180.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "BrowseComp",
+        "category": "agentic",
+        "score": 89.3,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "GPQA Diamond",
+        "category": "reasoning",
+        "score": 94.4,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "ARC-AGI-2",
+        "category": "reasoning",
+        "score": 83.3,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 89.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 98.0,
+    "efficiency_index": 45.0,
+    "freshness_index": 94.0,
+    "trust_index": 94.0,
+    "value_score": 57.0,
+    "best_for": [
+      "hard research",
+      "complex professional review",
+      "premium analysis"
+    ],
+    "spotlight": "GPT-5.4 Pro is a hosted API candidate for hard research, complex professional review.",
+    "source_urls": [
+      "https://openai.com/index/introducing-gpt-5-4/",
+      "https://developers.openai.com/api/docs/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-opus-4-8",
+    "name": "Claude Opus 4.8",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2026-05-28",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 5.0,
+    "output_price_per_million": 25.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 94.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 93.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 96.9,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 98.0,
+    "efficiency_index": 72.0,
+    "freshness_index": 98.0,
+    "trust_index": 93.0,
+    "value_score": 82.0,
+    "best_for": [
+      "complex reasoning",
+      "long-horizon coding",
+      "high-autonomy work"
+    ],
+    "spotlight": "Claude Opus 4.8 is a hosted API candidate for complex reasoning, long-horizon coding.",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-5-4",
+    "name": "GPT-5.4",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2026-03-05",
+    "modality": "text+vision+tools",
+    "access": "api+chatgpt+codex",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 2.5,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "GDPval",
+        "category": "productivity",
+        "score": 83.0,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-Bench Pro",
+        "category": "coding",
+        "score": 57.7,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "OSWorld-Verified",
+        "category": "agentic",
+        "score": 75.0,
+        "max_score": 100.0,
+        "source": "OpenAI release eval",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 94.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 97.0,
+    "efficiency_index": 82.0,
+    "freshness_index": 94.0,
+    "trust_index": 94.0,
+    "value_score": 88.0,
+    "best_for": [
+      "professional work",
+      "computer-use agents",
+      "long-context documents"
+    ],
+    "spotlight": "GPT-5.4 is a hosted API candidate for professional work, computer-use agents.",
+    "source_urls": [
+      "https://openai.com/index/introducing-gpt-5-4/",
+      "https://developers.openai.com/api/docs/models"
+    ]
+  },
+  {
+    "id": "google-gemini-3-5-flash",
+    "name": "Gemini 3.5 Flash",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2026-06-15",
+    "modality": "text+vision+audio+video",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 95.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 92.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 95.6,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 95.5,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 97.0,
+    "efficiency_index": 89.0,
+    "freshness_index": 100.0,
+    "trust_index": 90.0,
+    "value_score": 91.0,
+    "best_for": [
+      "sustained frontier coding",
+      "agentic workloads",
+      "multimodal reasoning"
+    ],
+    "spotlight": "Gemini 3.5 Flash is a hosted API candidate for sustained frontier coding, agentic workloads.",
+    "source_urls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-o3",
+    "name": "o3",
+    "provider": "OpenAI",
+    "family": "o-series",
+    "release_date": "2025-04-16",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 10.0,
+    "output_price_per_million": 40.0,
+    "median_latency_ms": 2100,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 87.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 73.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 90.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 95.5,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 97.0,
+    "efficiency_index": 60.0,
+    "freshness_index": 74.0,
+    "trust_index": 90.0,
+    "value_score": 62.0,
+    "best_for": [
+      "hard reasoning",
+      "math-heavy workflows",
+      "deep code review"
+    ],
+    "spotlight": "o3 is a hosted API candidate for hard reasoning, math-heavy workflows.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "anthropic-claude-opus-4",
+    "name": "Claude Opus 4",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2025-05-22",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 15.0,
+    "output_price_per_million": 75.0,
+    "median_latency_ms": 1780,
+    "arena_rank": 2,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 88.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-bench Verified",
+        "category": "coding",
+        "score": 63.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1315.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 2,
+        "verified": false
+      }
+    ],
+    "performance_index": 96.0,
+    "efficiency_index": 62.0,
+    "freshness_index": 73.0,
+    "trust_index": 88.0,
+    "value_score": 61.0,
+    "best_for": [
+      "hard reasoning",
+      "complex coding",
+      "high-stakes analysis"
+    ],
+    "spotlight": "Premium reasoning pick when quality matters more than unit cost.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "anthropic-claude-sonnet-4-6",
+    "name": "Claude Sonnet 4.6",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2026-03-24",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 93.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 89.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 93.8,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 95.1,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 96.0,
+    "efficiency_index": 84.0,
+    "freshness_index": 92.0,
+    "trust_index": 92.0,
+    "value_score": 89.0,
+    "best_for": [
+      "balanced frontier agents",
+      "coding at scale",
+      "analysis workflows"
+    ],
+    "spotlight": "Claude Sonnet 4.6 is a hosted API candidate for balanced frontier agents, coding at scale.",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "google-gemini-3-1-pro",
+    "name": "Gemini 3.1 Pro",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2026-02-19",
+    "modality": "text+vision+audio+video",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 92.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 92.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 94.7,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 96.0,
+    "efficiency_index": 75.0,
+    "freshness_index": 96.0,
+    "trust_index": 90.0,
+    "value_score": 83.0,
+    "best_for": [
+      "complex problem solving",
+      "large multimodal context",
+      "simulation building"
+    ],
+    "spotlight": "Gemini 3.1 Pro is a hosted API candidate for complex problem solving, large multimodal context.",
+    "source_urls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "google-gemini-2-5-pro",
+    "name": "Gemini 2.5 Pro",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2025-03-25",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 1.25,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1560,
+    "arena_rank": 3,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 87.5,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "MMMU",
+        "category": "multimodal",
+        "score": 79.4,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1301.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 3,
+        "verified": false
+      }
+    ],
+    "performance_index": 94.0,
+    "efficiency_index": 77.0,
+    "freshness_index": 70.0,
+    "trust_index": 86.0,
+    "value_score": 81.0,
+    "best_for": [
+      "multimodal analysis",
+      "research synthesis",
+      "large documents"
+    ],
+    "spotlight": "Strong multimodal and long-context option for research-heavy work.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "openai-gpt-4-1",
+    "name": "GPT-4.1",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2025-04-14",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 8.0,
+    "median_latency_ms": 1320,
+    "arena_rank": 4,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 86.1,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-bench Verified",
+        "category": "coding",
+        "score": 54.6,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1287.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 4,
+        "verified": false
+      }
+    ],
+    "performance_index": 93.0,
+    "efficiency_index": 75.0,
+    "freshness_index": 68.0,
+    "trust_index": 91.0,
+    "value_score": 78.0,
+    "best_for": [
+      "agent workflows",
+      "long-context analysis",
+      "code review"
+    ],
+    "spotlight": "Balanced frontier model with strong tool-use and long-context fit.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "anthropic-claude-sonnet-4",
+    "name": "Claude Sonnet 4",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2025-05-22",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 1120,
+    "arena_rank": 5,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "agentic",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 85.9,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-bench Verified",
+        "category": "coding",
+        "score": 60.1,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1278.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 5,
+        "verified": false
+      }
+    ],
+    "performance_index": 92.0,
+    "efficiency_index": 82.0,
+    "freshness_index": 74.0,
+    "trust_index": 87.0,
+    "value_score": 84.0,
+    "best_for": [
+      "coding agents",
+      "workflow automation",
+      "balanced reasoning"
+    ],
+    "spotlight": "A strong default when you need Opus-like behavior at production scale.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "google-gemini-3-flash",
+    "name": "Gemini 3 Flash",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2026-06-15",
+    "modality": "text+vision+audio+video",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 92.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 93.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 92.5,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 91.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 92.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 98.0,
+    "trust_index": 89.0,
+    "value_score": 94.0,
+    "best_for": [
+      "high-throughput agents",
+      "multimodal apps",
+      "low-cost reasoning"
+    ],
+    "spotlight": "Gemini 3 Flash is a hosted API candidate for high-throughput agents, multimodal apps.",
+    "source_urls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-o1",
+    "name": "o1",
+    "provider": "OpenAI",
+    "family": "o-series",
+    "release_date": "2024-12-05",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 15.0,
+    "output_price_per_million": 60.0,
+    "median_latency_ms": 2300,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 81.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 66.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 85.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 91.1,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 92.0,
+    "efficiency_index": 54.0,
+    "freshness_index": 58.0,
+    "trust_index": 88.0,
+    "value_score": 54.0,
+    "best_for": [
+      "deliberate reasoning",
+      "technical review",
+      "complex planning"
+    ],
+    "spotlight": "o1 is a hosted API candidate for deliberate reasoning, technical review.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "anthropic-claude-haiku-4-5",
+    "name": "Claude Haiku 4.5",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2025-10-01",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 1.0,
+    "output_price_per_million": 5.0,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 90.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 90.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 91.0,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 91.0,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 91.0,
+    "efficiency_index": 91.0,
+    "freshness_index": 88.0,
+    "trust_index": 91.0,
+    "value_score": 90.0,
+    "best_for": [
+      "fast near-frontier work",
+      "support automation",
+      "budget coding"
+    ],
+    "spotlight": "Claude Haiku 4.5 is a hosted API candidate for fast near-frontier work, support automation.",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-7-sonnet",
+    "name": "Claude 3.7 Sonnet",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2025-02-24",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 1180,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "agentic",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 86.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 89.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 90.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 91.0,
+    "efficiency_index": 82.0,
+    "freshness_index": 66.0,
+    "trust_index": 88.0,
+    "value_score": 84.0,
+    "best_for": [
+      "coding agents",
+      "analysis workflows",
+      "tool-using assistants"
+    ],
+    "spotlight": "Claude 3.7 Sonnet is a hosted API candidate for coding agents, analysis workflows.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "qwen-qwen3-235b-a22b",
+    "name": "Qwen3 235B-A22B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-04-28",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 235.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.7,
+    "output_price_per_million": 2.8,
+    "median_latency_ms": 1220,
+    "arena_rank": 8,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 84.8,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "LiveCodeBench",
+        "category": "coding",
+        "score": 59.1,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1256.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 8,
+        "verified": false
+      }
+    ],
+    "performance_index": 90.0,
+    "efficiency_index": 91.0,
+    "freshness_index": 76.0,
+    "trust_index": 83.0,
+    "value_score": 94.0,
+    "best_for": [
+      "coding assistants",
+      "open model stacks",
+      "latency-sensitive APIs"
+    ],
+    "spotlight": "High-value open-weight candidate for code and reasoning workloads.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "moonshot-kimi-k2",
+    "name": "Kimi K2",
+    "provider": "Moonshot AI",
+    "family": "Kimi",
+    "release_date": "2025-07-11",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 1000.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1520,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "agentic",
+      "open-weight"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 86.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 83.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 87.5,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 90.0,
+    "efficiency_index": 76.0,
+    "freshness_index": 88.0,
+    "trust_index": 76.0,
+    "value_score": 83.0,
+    "best_for": [
+      "agentic coding",
+      "open-weight frontier",
+      "tool workflows"
+    ],
+    "spotlight": "Kimi K2 is a open-control candidate for agentic coding, open-weight frontier.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "deepseek-r1",
+    "name": "DeepSeek-R1",
+    "provider": "DeepSeek",
+    "family": "DeepSeek",
+    "release_date": "2025-01-20",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 671.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.55,
+    "output_price_per_million": 2.19,
+    "median_latency_ms": 1880,
+    "arena_rank": 9,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "AIME",
+        "category": "reasoning",
+        "score": 79.8,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "SWE-bench Verified",
+        "category": "coding",
+        "score": 49.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1248.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 9,
+        "verified": false
+      }
+    ],
+    "performance_index": 89.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 58.0,
+    "trust_index": 79.0,
+    "value_score": 92.0,
+    "best_for": [
+      "reasoning at scale",
+      "open deployments",
+      "budget-sensitive apps"
+    ],
+    "spotlight": "Open-weight reasoning option with unusually strong value economics.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "openai-o4-mini",
+    "name": "o4-mini",
+    "provider": "OpenAI",
+    "family": "o-series",
+    "release_date": "2025-04-16",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 1.1,
+    "output_price_per_million": 4.4,
+    "median_latency_ms": 880,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 87.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 89.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 88.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 88.0,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 88.0,
+    "efficiency_index": 90.0,
+    "freshness_index": 74.0,
+    "trust_index": 88.0,
+    "value_score": 91.0,
+    "best_for": [
+      "reasoning at volume",
+      "coding copilots",
+      "structured analysis"
+    ],
+    "spotlight": "o4-mini is a hosted API candidate for reasoning at volume, coding copilots.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-5-sonnet",
+    "name": "Claude 3.5 Sonnet",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2024-06-20",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 1120,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 86.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 88.0,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 88.0,
+    "efficiency_index": 78.0,
+    "freshness_index": 49.0,
+    "trust_index": 88.0,
+    "value_score": 80.0,
+    "best_for": [
+      "coding",
+      "writing",
+      "analysis"
+    ],
+    "spotlight": "Claude 3.5 Sonnet is a hosted API candidate for coding, writing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemini-2-0-pro-experimental",
+    "name": "Gemini 2.0 Pro Experimental",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2025-02-05",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 2000000,
+    "input_price_per_million": 1.25,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1490,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "long-context"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 85.8,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 86.2,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 88.0,
+    "efficiency_index": 76.0,
+    "freshness_index": 65.0,
+    "trust_index": 80.0,
+    "value_score": 79.0,
+    "best_for": [
+      "very large context",
+      "research synthesis",
+      "document analysis"
+    ],
+    "spotlight": "Gemini 2.0 Pro Experimental is a hosted API candidate for very large context, research synthesis.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "xai-grok-3",
+    "name": "Grok 3",
+    "provider": "xAI",
+    "family": "Grok",
+    "release_date": "2025-02-17",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 1410,
+    "arena_rank": 7,
+    "capability_tags": [
+      "reasoning",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 84.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1262.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 7,
+        "verified": false
+      }
+    ],
+    "performance_index": 87.0,
+    "efficiency_index": 69.0,
+    "freshness_index": 64.0,
+    "trust_index": 72.0,
+    "value_score": 66.0,
+    "best_for": [
+      "general assistants",
+      "consumer UX",
+      "quick reasoning"
+    ],
+    "spotlight": "Useful general model, strongest when social and real-time context matter.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "google-gemini-3-1-flash-lite",
+    "name": "Gemini 3.1 Flash-Lite",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2026-06-15",
+    "modality": "text+vision+audio+video",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": null,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 90.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 94.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 87.4,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 87.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 96.0,
+    "trust_index": 89.0,
+    "value_score": 97.0,
+    "best_for": [
+      "lightweight multimodal workflows",
+      "fast extraction",
+      "budget automation"
+    ],
+    "spotlight": "Gemini 3.1 Flash-Lite is a hosted API candidate for lightweight multimodal workflows, fast extraction.",
+    "source_urls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://artificialanalysis.ai/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-4o",
+    "name": "GPT-4o",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2024-05-13",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.5,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 980,
+    "arena_rank": 10,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal",
+      "low-latency"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 82.5,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "MMMU",
+        "category": "multimodal",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1235.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 10,
+        "verified": false
+      }
+    ],
+    "performance_index": 86.0,
+    "efficiency_index": 78.0,
+    "freshness_index": 49.0,
+    "trust_index": 89.0,
+    "value_score": 74.0,
+    "best_for": [
+      "multimodal assistants",
+      "voice workflows",
+      "general apps"
+    ],
+    "spotlight": "A mature multimodal baseline with good latency and broad ecosystem fit.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "openai-o3-mini",
+    "name": "o3-mini",
+    "provider": "OpenAI",
+    "family": "o-series",
+    "release_date": "2025-01-31",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 1.1,
+    "output_price_per_million": 4.4,
+    "median_latency_ms": 930,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 84.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 87.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 86.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 86.0,
+    "efficiency_index": 87.0,
+    "freshness_index": 65.0,
+    "trust_index": 88.0,
+    "value_score": 88.0,
+    "best_for": [
+      "math reasoning",
+      "coding assistants",
+      "analysis queues"
+    ],
+    "spotlight": "o3-mini is a hosted API candidate for math reasoning, coding assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "minimax-m1",
+    "name": "MiniMax-M1",
+    "provider": "MiniMax",
+    "family": "MiniMax",
+    "release_date": "2025-06-16",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1560,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "long-context",
+      "open-weight",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 83.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 86.0,
+    "efficiency_index": 78.0,
+    "freshness_index": 83.0,
+    "trust_index": 74.0,
+    "value_score": 84.0,
+    "best_for": [
+      "open reasoning",
+      "long-context agents",
+      "research workflows"
+    ],
+    "spotlight": "MiniMax-M1 is a open-control candidate for open reasoning, long-context agents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "meta-llama-4-maverick",
+    "name": "Llama 4 Maverick",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2025-04-05",
+    "modality": "text+vision",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 400.0,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1480,
+    "arena_rank": 11,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMMU",
+        "category": "multimodal",
+        "score": 73.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 80.4,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1215.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 11,
+        "verified": false
+      }
+    ],
+    "performance_index": 84.0,
+    "efficiency_index": 84.0,
+    "freshness_index": 72.0,
+    "trust_index": 82.0,
+    "value_score": 86.0,
+    "best_for": [
+      "self-hosting",
+      "multimodal apps",
+      "long-context retrieval"
+    ],
+    "spotlight": "Open multimodal model for teams that need control over deployment.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "google-gemini-2-5-flash",
+    "name": "Gemini 2.5 Flash",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2025-04-17",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.3,
+    "output_price_per_million": 2.5,
+    "median_latency_ms": 690,
+    "arena_rank": 12,
+    "capability_tags": [
+      "coding",
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 80.2,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": true
+      },
+      {
+        "name": "MMMU",
+        "category": "multimodal",
+        "score": 74.1,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1208.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 12,
+        "verified": false
+      }
+    ],
+    "performance_index": 84.0,
+    "efficiency_index": 96.0,
+    "freshness_index": 75.0,
+    "trust_index": 84.0,
+    "value_score": 96.0,
+    "best_for": [
+      "high-volume apps",
+      "large documents",
+      "fast multimodal flows"
+    ],
+    "spotlight": "The value lane for teams that need speed, context, and multimodal reach.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "openai-gpt-4-1-mini",
+    "name": "GPT-4.1 Mini",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2025-04-14",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.4,
+    "output_price_per_million": 1.6,
+    "median_latency_ms": 760,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 85.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 91.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 85.8,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 85.1,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 84.0,
+    "efficiency_index": 94.0,
+    "freshness_index": 70.0,
+    "trust_index": 89.0,
+    "value_score": 95.0,
+    "best_for": [
+      "high-volume agents",
+      "long-context extraction",
+      "cost-controlled coding"
+    ],
+    "spotlight": "GPT-4.1 Mini is a hosted API candidate for high-volume agents, long-context extraction.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-opus",
+    "name": "Claude 3 Opus",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2024-03-04",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 15.0,
+    "output_price_per_million": 75.0,
+    "median_latency_ms": 1780,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 62.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 78.6,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 84.7,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 84.0,
+    "efficiency_index": 54.0,
+    "freshness_index": 38.0,
+    "trust_index": 87.0,
+    "value_score": 48.0,
+    "best_for": [
+      "high-quality writing",
+      "analysis",
+      "legacy Opus apps"
+    ],
+    "spotlight": "Claude 3 Opus is a hosted API candidate for high-quality writing, analysis.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "deepseek-v3",
+    "name": "DeepSeek-V3",
+    "provider": "DeepSeek",
+    "family": "DeepSeek",
+    "release_date": "2024-12-26",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 671.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.27,
+    "output_price_per_million": 1.1,
+    "median_latency_ms": 1040,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 82.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 89.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 85.1,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 84.0,
+    "efficiency_index": 90.0,
+    "freshness_index": 59.0,
+    "trust_index": 79.0,
+    "value_score": 94.0,
+    "best_for": [
+      "coding at scale",
+      "open chat",
+      "budget production"
+    ],
+    "spotlight": "DeepSeek-V3 is a open-control candidate for coding at scale, open chat.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "openai-o1-mini",
+    "name": "o1-mini",
+    "provider": "OpenAI",
+    "family": "o-series",
+    "release_date": "2024-09-12",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 1.1,
+    "output_price_per_million": 4.4,
+    "median_latency_ms": 960,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 81.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 83.5,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 83.0,
+    "efficiency_index": 86.0,
+    "freshness_index": 53.0,
+    "trust_index": 87.0,
+    "value_score": 87.0,
+    "best_for": [
+      "reasoning queues",
+      "STEM tutoring",
+      "coding analysis"
+    ],
+    "spotlight": "o1-mini is a hosted API candidate for reasoning queues, STEM tutoring.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "meta-llama-3-1-405b-instruct",
+    "name": "Llama 3.1 405B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-07-23",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 405.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1820,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 78.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 75.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 80.1,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 83.0,
+    "efficiency_index": 67.0,
+    "freshness_index": 47.0,
+    "trust_index": 84.0,
+    "value_score": 76.0,
+    "best_for": [
+      "large open deployments",
+      "distillation",
+      "self-hosted reasoning"
+    ],
+    "spotlight": "Llama 3.1 405B Instruct is a open-control candidate for large open deployments, distillation.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "qwen-qwq-32b",
+    "name": "QwQ-32B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-03-05",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 32.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 980,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 82.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 83.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 83.0,
+    "efficiency_index": 85.0,
+    "freshness_index": 68.0,
+    "trust_index": 79.0,
+    "value_score": 90.0,
+    "best_for": [
+      "open reasoning",
+      "math",
+      "coding analysis"
+    ],
+    "spotlight": "QwQ-32B is a open-control candidate for open reasoning, math.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-4-turbo",
+    "name": "GPT-4 Turbo",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2023-11-06",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 10.0,
+    "output_price_per_million": 30.0,
+    "median_latency_ms": 1480,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 66.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 78.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 83.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 82.0,
+    "efficiency_index": 62.0,
+    "freshness_index": 32.0,
+    "trust_index": 88.0,
+    "value_score": 56.0,
+    "best_for": [
+      "legacy GPT-4 apps",
+      "stable integrations",
+      "general analysis"
+    ],
+    "spotlight": "GPT-4 Turbo is a hosted API candidate for legacy GPT-4 apps, stable integrations.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "mistral-large-2",
+    "name": "Mistral Large 2",
+    "provider": "Mistral AI",
+    "family": "Mistral",
+    "release_date": "2024-07-24",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 6.0,
+    "median_latency_ms": 980,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 78.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.6,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 82.0,
+    "efficiency_index": 80.0,
+    "freshness_index": 47.0,
+    "trust_index": 81.0,
+    "value_score": 82.0,
+    "best_for": [
+      "enterprise assistants",
+      "code generation",
+      "multilingual apps"
+    ],
+    "spotlight": "Mistral Large 2 is a hosted API candidate for enterprise assistants, code generation.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "perplexity-sonar-reasoning-pro",
+    "name": "Sonar Reasoning Pro",
+    "provider": "Perplexity",
+    "family": "Sonar",
+    "release_date": "2025-01-21",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 8.0,
+    "median_latency_ms": 1540,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 75.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 82.0,
+    "efficiency_index": 70.0,
+    "freshness_index": 63.0,
+    "trust_index": 77.0,
+    "value_score": 73.0,
+    "best_for": [
+      "search reasoning",
+      "research QA",
+      "citation-heavy answers"
+    ],
+    "spotlight": "Sonar Reasoning Pro is a hosted API candidate for search reasoning, research QA.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "qwen-qwen3-32b",
+    "name": "Qwen3 32B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-04-28",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 32.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.2,
+    "output_price_per_million": 0.8,
+    "median_latency_ms": 620,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 83.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 91.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 84.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 82.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 76.0,
+    "trust_index": 82.0,
+    "value_score": 96.0,
+    "best_for": [
+      "coding assistants",
+      "private reasoning",
+      "low-cost agents"
+    ],
+    "spotlight": "Qwen3 32B is a open-control candidate for coding assistants, private reasoning.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-medium-3",
+    "name": "Mistral Medium 3",
+    "provider": "Mistral AI",
+    "family": "Mistral",
+    "release_date": "2025-05-07",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.4,
+    "output_price_per_million": 2.0,
+    "median_latency_ms": 920,
+    "arena_rank": 13,
+    "capability_tags": [
+      "coding",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "LiveCodeBench",
+        "category": "coding",
+        "score": 52.4,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 78.6,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1198.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 13,
+        "verified": false
+      }
+    ],
+    "performance_index": 81.0,
+    "efficiency_index": 93.0,
+    "freshness_index": 77.0,
+    "trust_index": 78.0,
+    "value_score": 95.0,
+    "best_for": [
+      "production assistants",
+      "cost control",
+      "fast iteration"
+    ],
+    "spotlight": "A pragmatic fast lane for production tasks with tight cost limits.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "meta-llama-3-3-70b-instruct",
+    "name": "Llama 3.3 70B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-12-06",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 70.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 780,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 80.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 82.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 81.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 58.0,
+    "trust_index": 84.0,
+    "value_score": 90.0,
+    "best_for": [
+      "open assistants",
+      "self-hosted chat",
+      "enterprise fine-tuning"
+    ],
+    "spotlight": "Llama 3.3 70B Instruct is a open-control candidate for open assistants, self-hosted chat.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "qwen-qwen2-5-coder-32b",
+    "name": "Qwen2.5-Coder 32B",
+    "provider": "Alibaba",
+    "family": "Qwen Coder",
+    "release_date": "2024-11-12",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 32.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.2,
+    "output_price_per_million": 0.8,
+    "median_latency_ms": 580,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 80.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 89.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 83.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 81.0,
+    "efficiency_index": 93.0,
+    "freshness_index": 57.0,
+    "trust_index": 81.0,
+    "value_score": 94.0,
+    "best_for": [
+      "code generation",
+      "repo agents",
+      "local coding copilots"
+    ],
+    "spotlight": "Qwen2.5-Coder 32B is a open-control candidate for code generation, repo agents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "cohere-command-a",
+    "name": "Command A",
+    "provider": "Cohere",
+    "family": "Command",
+    "release_date": "2025-03-13",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 256000,
+    "input_price_per_million": 2.5,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1040,
+    "arena_rank": 16,
+    "capability_tags": [
+      "agentic",
+      "long-context",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 78.0,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "RAG QA",
+        "category": "retrieval",
+        "score": 82.4,
+        "max_score": 100.0,
+        "source": "Internal eval",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Arena preference",
+        "category": "preference",
+        "score": 1168.0,
+        "max_score": 1400.0,
+        "source": "Arena / LMArena",
+        "rank": 16,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 82.0,
+    "freshness_index": 63.0,
+    "trust_index": 80.0,
+    "value_score": 83.0,
+    "best_for": [
+      "enterprise RAG",
+      "agent workflows",
+      "document-heavy support"
+    ],
+    "spotlight": "Enterprise-friendly long-context model with strong retrieval ergonomics.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "https://arena.ai/?leaderboard"
+    ]
+  },
+  {
+    "id": "google-gemini-1-5-pro",
+    "name": "Gemini 1.5 Pro",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2024-02-15",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 2000000,
+    "input_price_per_million": 1.25,
+    "output_price_per_million": 5.0,
+    "median_latency_ms": 1320,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "multimodal",
+      "long-context"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 80.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 81.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 78.0,
+    "freshness_index": 38.0,
+    "trust_index": 86.0,
+    "value_score": 82.0,
+    "best_for": [
+      "large documents",
+      "video/audio analysis",
+      "enterprise research"
+    ],
+    "spotlight": "Gemini 1.5 Pro is a hosted API candidate for large documents, video/audio analysis.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "xai-grok-3-mini",
+    "name": "Grok 3 Mini",
+    "provider": "xAI",
+    "family": "Grok",
+    "release_date": "2025-02-17",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.3,
+    "output_price_per_million": 0.5,
+    "median_latency_ms": 640,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 78.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 91.0,
+    "freshness_index": 64.0,
+    "trust_index": 72.0,
+    "value_score": 88.0,
+    "best_for": [
+      "fast reasoning",
+      "consumer assistants",
+      "budget analysis"
+    ],
+    "spotlight": "Grok 3 Mini is a hosted API candidate for fast reasoning, consumer assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "mistral-pixtral-large",
+    "name": "Pixtral Large",
+    "provider": "Mistral AI",
+    "family": "Pixtral",
+    "release_date": "2024-11-18",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 6.0,
+    "median_latency_ms": 1130,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "reasoning"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 77.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 79.8,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 74.0,
+    "freshness_index": 58.0,
+    "trust_index": 79.0,
+    "value_score": 77.0,
+    "best_for": [
+      "vision analysis",
+      "document understanding",
+      "multilingual apps"
+    ],
+    "spotlight": "Pixtral Large is a hosted API candidate for vision analysis, document understanding.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "meta-llama-4-scout",
+    "name": "Llama 4 Scout",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2025-04-05",
+    "modality": "text+vision",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 109.0,
+    "context_window_tokens": 10000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 980,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 81.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 80.4,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 87.0,
+    "freshness_index": 72.0,
+    "trust_index": 82.0,
+    "value_score": 88.0,
+    "best_for": [
+      "ultra-long context",
+      "open multimodal apps",
+      "document retrieval"
+    ],
+    "spotlight": "Llama 4 Scout is a open-control candidate for ultra-long context, open multimodal apps.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "qwen-qwen2-5-72b-instruct",
+    "name": "Qwen2.5 72B Instruct",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2024-09-19",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 72.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.35,
+    "output_price_per_million": 1.4,
+    "median_latency_ms": 760,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 50.0,
+    "trust_index": 82.0,
+    "value_score": 90.0,
+    "best_for": [
+      "open chat",
+      "multilingual agents",
+      "coding"
+    ],
+    "spotlight": "Qwen2.5 72B Instruct is a open-control candidate for open chat, multilingual agents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-llama-70b",
+    "name": "DeepSeek-R1-Distill-Llama-70B",
+    "provider": "DeepSeek",
+    "family": "DeepSeek Distill",
+    "release_date": "2025-01-20",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 70.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 880,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 78.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 80.0,
+    "efficiency_index": 87.0,
+    "freshness_index": 58.0,
+    "trust_index": 78.0,
+    "value_score": 88.0,
+    "best_for": [
+      "open reasoning",
+      "self-hosted math",
+      "coding analysis"
+    ],
+    "spotlight": "DeepSeek-R1-Distill-Llama-70B is a open-control candidate for open reasoning, self-hosted math.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-5-haiku",
+    "name": "Claude 3.5 Haiku",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2024-10-22",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 0.8,
+    "output_price_per_million": 4.0,
+    "median_latency_ms": 620,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.2,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 80.8,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 91.0,
+    "freshness_index": 55.0,
+    "trust_index": 87.0,
+    "value_score": 89.0,
+    "best_for": [
+      "fast support",
+      "summarization",
+      "document extraction"
+    ],
+    "spotlight": "Claude 3.5 Haiku is a hosted API candidate for fast support, summarization.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemini-2-5-flash-lite",
+    "name": "Gemini 2.5 Flash-Lite",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2025-06-17",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.1,
+    "output_price_per_million": 0.4,
+    "median_latency_ms": 390,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 83.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 92.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 80.1,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 83.0,
+    "trust_index": 84.0,
+    "value_score": 98.0,
+    "best_for": [
+      "massive throughput",
+      "document pipelines",
+      "multimodal extraction"
+    ],
+    "spotlight": "Gemini 2.5 Flash-Lite is a hosted API candidate for massive throughput, document pipelines.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "amazon-nova-pro",
+    "name": "Nova Pro",
+    "provider": "Amazon",
+    "family": "Nova",
+    "release_date": "2024-12-03",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 300000,
+    "input_price_per_million": 0.8,
+    "output_price_per_million": 3.2,
+    "median_latency_ms": 840,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "multimodal",
+      "long-context",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 79.9,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 58.0,
+    "trust_index": 83.0,
+    "value_score": 87.0,
+    "best_for": [
+      "AWS-native apps",
+      "vision workflows",
+      "enterprise RAG"
+    ],
+    "spotlight": "Nova Pro is a hosted API candidate for AWS-native apps, vision workflows.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "perplexity-sonar-pro",
+    "name": "Sonar Pro",
+    "provider": "Perplexity",
+    "family": "Sonar",
+    "release_date": "2025-01-21",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 1320,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 73.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 72.0,
+    "freshness_index": 63.0,
+    "trust_index": 78.0,
+    "value_score": 70.0,
+    "best_for": [
+      "web-grounded search",
+      "answer engines",
+      "research assistants"
+    ],
+    "spotlight": "Sonar Pro is a hosted API candidate for web-grounded search, answer engines.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "zhipu-glm-4-plus",
+    "name": "GLM-4-Plus",
+    "provider": "Zhipu AI",
+    "family": "GLM",
+    "release_date": "2024-09-05",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1080,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 74.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 77.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 78.6,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 77.0,
+    "freshness_index": 50.0,
+    "trust_index": 73.0,
+    "value_score": 77.0,
+    "best_for": [
+      "Chinese enterprise apps",
+      "agents",
+      "analysis"
+    ],
+    "spotlight": "GLM-4-Plus is a hosted API candidate for Chinese enterprise apps, agents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "qwen-qwen2-5-vl-72b",
+    "name": "Qwen2.5-VL 72B",
+    "provider": "Alibaba",
+    "family": "Qwen VL",
+    "release_date": "2025-01-26",
+    "modality": "text+vision",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 72.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 940,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 83.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 79.2,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 84.0,
+    "freshness_index": 64.0,
+    "trust_index": 80.0,
+    "value_score": 88.0,
+    "best_for": [
+      "open vision",
+      "document extraction",
+      "visual agents"
+    ],
+    "spotlight": "Qwen2.5-VL 72B is a open-control candidate for open vision, document extraction.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "nvidia-llama-3-1-nemotron-70b",
+    "name": "Llama 3.1 Nemotron 70B",
+    "provider": "NVIDIA",
+    "family": "Nemotron",
+    "release_date": "2024-10-15",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 70.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 790,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 80.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 79.0,
+    "efficiency_index": 86.0,
+    "freshness_index": 53.0,
+    "trust_index": 79.0,
+    "value_score": 87.0,
+    "best_for": [
+      "reward-tuned chat",
+      "enterprise open agents",
+      "self-hosting"
+    ],
+    "spotlight": "Llama 3.1 Nemotron 70B is a open-control candidate for reward-tuned chat, enterprise open agents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-4o-mini",
+    "name": "GPT-4o mini",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2024-07-18",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.15,
+    "output_price_per_million": 0.6,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 80.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 90.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 80.4,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 54.0,
+    "trust_index": 89.0,
+    "value_score": 96.0,
+    "best_for": [
+      "support bots",
+      "vision extraction",
+      "budget assistants"
+    ],
+    "spotlight": "GPT-4o mini is a hosted API candidate for support bots, vision extraction.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemini-2-0-flash",
+    "name": "Gemini 2.0 Flash",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2024-12-11",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.1,
+    "output_price_per_million": 0.4,
+    "median_latency_ms": 470,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 80.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 90.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 79.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 59.0,
+    "trust_index": 84.0,
+    "value_score": 96.0,
+    "best_for": [
+      "realtime assistants",
+      "large documents",
+      "multimodal apps"
+    ],
+    "spotlight": "Gemini 2.0 Flash is a hosted API candidate for realtime assistants, large documents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "xai-grok-2",
+    "name": "Grok 2",
+    "provider": "xAI",
+    "family": "Grok",
+    "release_date": "2024-08-13",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1160,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 73.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 76.9,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 72.0,
+    "freshness_index": 45.0,
+    "trust_index": 71.0,
+    "value_score": 70.0,
+    "best_for": [
+      "general assistants",
+      "current-events UX",
+      "analysis"
+    ],
+    "spotlight": "Grok 2 is a hosted API candidate for general assistants, current-events UX.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "cohere-command-r-plus",
+    "name": "Command R+",
+    "provider": "Cohere",
+    "family": "Command",
+    "release_date": "2024-04-04",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.5,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1120,
+    "arena_rank": null,
+    "capability_tags": [
+      "agentic",
+      "long-context",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 79.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 80.0,
+    "freshness_index": 40.0,
+    "trust_index": 82.0,
+    "value_score": 80.0,
+    "best_for": [
+      "RAG",
+      "tool use",
+      "enterprise assistants"
+    ],
+    "spotlight": "Command R+ is a hosted API candidate for RAG, tool use.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "reka-core",
+    "name": "Reka Core",
+    "provider": "Reka",
+    "family": "Reka",
+    "release_date": "2024-04-15",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1180,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 74.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 77.1,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 73.0,
+    "freshness_index": 40.0,
+    "trust_index": 74.0,
+    "value_score": 72.0,
+    "best_for": [
+      "multimodal apps",
+      "general assistants",
+      "research prototypes"
+    ],
+    "spotlight": "Reka Core is a hosted API candidate for multimodal apps, general assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "minimax-text-01",
+    "name": "MiniMax-Text-01",
+    "provider": "MiniMax",
+    "family": "MiniMax",
+    "release_date": "2025-01-15",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1240,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "reasoning",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 80.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 80.0,
+    "freshness_index": 63.0,
+    "trust_index": 71.0,
+    "value_score": 82.0,
+    "best_for": [
+      "long-context chat",
+      "Chinese/English workflows",
+      "document agents"
+    ],
+    "spotlight": "MiniMax-Text-01 is a hosted API candidate for long-context chat, Chinese/English workflows.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "meta-llama-3-1-70b-instruct",
+    "name": "Llama 3.1 70B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-07-23",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 70.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 760,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 79.8,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 47.0,
+    "trust_index": 84.0,
+    "value_score": 88.0,
+    "best_for": [
+      "self-hosted chat",
+      "fine-tuning",
+      "retrieval assistants"
+    ],
+    "spotlight": "Llama 3.1 70B Instruct is a open-control candidate for self-hosted chat, fine-tuning.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "qwen-qwen3-30b-a3b",
+    "name": "Qwen3 30B-A3B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-04-28",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 30.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.12,
+    "output_price_per_million": 0.48,
+    "median_latency_ms": 360,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 81.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 91.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 81.6,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 76.0,
+    "trust_index": 81.0,
+    "value_score": 97.0,
+    "best_for": [
+      "MoE inference",
+      "coding at volume",
+      "fast reasoning"
+    ],
+    "spotlight": "Qwen3 30B-A3B is a open-control candidate for MoE inference, coding at volume.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "deepseek-coder-v2",
+    "name": "DeepSeek-Coder-V2",
+    "provider": "DeepSeek",
+    "family": "DeepSeek Coder",
+    "release_date": "2024-06-17",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 236.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 920,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 76.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 79.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 86.0,
+    "freshness_index": 44.0,
+    "trust_index": 78.0,
+    "value_score": 89.0,
+    "best_for": [
+      "code generation",
+      "repo Q&A",
+      "open coding agents"
+    ],
+    "spotlight": "DeepSeek-Coder-V2 is a open-control candidate for code generation, repo Q&A.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "nvidia-nemotron-4-340b-instruct",
+    "name": "Nemotron-4 340B Instruct",
+    "provider": "NVIDIA",
+    "family": "Nemotron",
+    "release_date": "2024-06-14",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 340.0,
+    "context_window_tokens": 4000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1850,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "open-weight"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 69.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 78.0,
+    "efficiency_index": 60.0,
+    "freshness_index": 44.0,
+    "trust_index": 79.0,
+    "value_score": 70.0,
+    "best_for": [
+      "synthetic data",
+      "large open deployments",
+      "alignment research"
+    ],
+    "spotlight": "Nemotron-4 340B Instruct is a open-control candidate for synthetic data, large open deployments.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-sonnet",
+    "name": "Claude 3 Sonnet",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2024-03-04",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 3.0,
+    "output_price_per_million": 15.0,
+    "median_latency_ms": 990,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "multimodal"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 74.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 79.0,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 75.0,
+    "freshness_index": 38.0,
+    "trust_index": 86.0,
+    "value_score": 72.0,
+    "best_for": [
+      "enterprise chat",
+      "summaries",
+      "general analysis"
+    ],
+    "spotlight": "Claude 3 Sonnet is a hosted API candidate for enterprise chat, summaries.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "xai-grok-2-vision",
+    "name": "Grok 2 Vision",
+    "provider": "xAI",
+    "family": "Grok",
+    "release_date": "2024-08-13",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 10.0,
+    "median_latency_ms": 1220,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "reasoning"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 71.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 75.5,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 70.0,
+    "freshness_index": 45.0,
+    "trust_index": 70.0,
+    "value_score": 68.0,
+    "best_for": [
+      "visual Q&A",
+      "consumer assistants",
+      "image-grounded chat"
+    ],
+    "spotlight": "Grok 2 Vision is a hosted API candidate for visual Q&A, consumer assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "mistral-codestral",
+    "name": "Codestral",
+    "provider": "Mistral AI",
+    "family": "Codestral",
+    "release_date": "2024-05-29",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 22.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": 0.3,
+    "output_price_per_million": 0.9,
+    "median_latency_ms": 590,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 76.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 79.7,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 92.0,
+    "freshness_index": 43.0,
+    "trust_index": 80.0,
+    "value_score": 91.0,
+    "best_for": [
+      "code completion",
+      "repo assistants",
+      "local coding stacks"
+    ],
+    "spotlight": "Codestral is a open-control candidate for code completion, repo assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "ai21-jamba-1-5-large",
+    "name": "Jamba 1.5 Large",
+    "provider": "AI21 Labs",
+    "family": "Jamba",
+    "release_date": "2024-08-22",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 256000,
+    "input_price_per_million": 2.0,
+    "output_price_per_million": 8.0,
+    "median_latency_ms": 1260,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "long-context",
+      "agentic"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 74.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 75.0,
+    "freshness_index": 47.0,
+    "trust_index": 78.0,
+    "value_score": 76.0,
+    "best_for": [
+      "long documents",
+      "enterprise workflows",
+      "structured writing"
+    ],
+    "spotlight": "Jamba 1.5 Large is a hosted API candidate for long documents, enterprise workflows.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-qwen-32b",
+    "name": "DeepSeek-R1-Distill-Qwen-32B",
+    "provider": "DeepSeek",
+    "family": "DeepSeek Distill",
+    "release_date": "2025-01-20",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 32.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 540,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 79.7,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 92.0,
+    "freshness_index": 58.0,
+    "trust_index": 78.0,
+    "value_score": 91.0,
+    "best_for": [
+      "small reasoning stacks",
+      "coding",
+      "private assistants"
+    ],
+    "spotlight": "DeepSeek-R1-Distill-Qwen-32B is a open-control candidate for small reasoning stacks, coding.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-mixtral-8x22b",
+    "name": "Mixtral 8x22B",
+    "provider": "Mistral AI",
+    "family": "Mixtral",
+    "release_date": "2024-04-17",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 141.0,
+    "context_window_tokens": 64000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 880,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 77.9,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 77.0,
+    "efficiency_index": 82.0,
+    "freshness_index": 40.0,
+    "trust_index": 80.0,
+    "value_score": 84.0,
+    "best_for": [
+      "open MoE",
+      "self-hosted assistants",
+      "coding"
+    ],
+    "spotlight": "Mixtral 8x22B is a open-control candidate for open MoE, self-hosted assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "microsoft-phi-4",
+    "name": "Phi-4",
+    "provider": "Microsoft",
+    "family": "Phi",
+    "release_date": "2024-12-12",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 14.0,
+    "context_window_tokens": 16000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 430,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "MMLU Pro",
+        "category": "reasoning",
+        "score": 75.0,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "LiveCodeBench",
+        "category": "coding",
+        "score": 45.0,
+        "max_score": 100.0,
+        "source": "OpenEvals",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 76.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 55.0,
+    "trust_index": 82.0,
+    "value_score": 93.0,
+    "best_for": [
+      "edge inference",
+      "small-model baselines",
+      "private deployments"
+    ],
+    "spotlight": "Small open-weight option for cheap local inference and baseline agents.",
+    "source_urls": [
+      "https://huggingface.co/docs/hub/leaderboard-data-guide"
+    ]
+  },
+  {
+    "id": "mistral-small-3",
+    "name": "Mistral Small 3",
+    "provider": "Mistral AI",
+    "family": "Mistral",
+    "release_date": "2025-01-30",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 24.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": 0.2,
+    "output_price_per_million": 0.6,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 78.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 88.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 79.4,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 76.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 64.0,
+    "trust_index": 81.0,
+    "value_score": 94.0,
+    "best_for": [
+      "fast agents",
+      "private deployment",
+      "cost control"
+    ],
+    "spotlight": "Mistral Small 3 is a open-control candidate for fast agents, private deployment.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "zero-one-ai-yi-large",
+    "name": "Yi-Large",
+    "provider": "01.AI",
+    "family": "Yi",
+    "release_date": "2024-05-13",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1040,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 76.0,
+    "efficiency_index": 76.0,
+    "freshness_index": 42.0,
+    "trust_index": 72.0,
+    "value_score": 76.0,
+    "best_for": [
+      "general reasoning",
+      "Chinese language apps",
+      "coding"
+    ],
+    "spotlight": "Yi-Large is a hosted API candidate for general reasoning, Chinese language apps.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "moonshot-v1",
+    "name": "Moonshot v1",
+    "provider": "Moonshot AI",
+    "family": "Kimi",
+    "release_date": "2024-03-18",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 1260,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "reasoning",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 79.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 76.0,
+    "efficiency_index": 80.0,
+    "freshness_index": 38.0,
+    "trust_index": 73.0,
+    "value_score": 82.0,
+    "best_for": [
+      "Chinese long-context",
+      "document QA",
+      "research synthesis"
+    ],
+    "spotlight": "Moonshot v1 is a hosted API candidate for Chinese long-context, document QA.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemma-3-27b-it",
+    "name": "Gemma 3 27B IT",
+    "provider": "Google",
+    "family": "Gemma",
+    "release_date": "2025-03-12",
+    "modality": "text+vision",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 27.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 480,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 88.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 77.3,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 76.0,
+    "efficiency_index": 94.0,
+    "freshness_index": 69.0,
+    "trust_index": 82.0,
+    "value_score": 94.0,
+    "best_for": [
+      "open vision",
+      "edge assistants",
+      "private multimodal apps"
+    ],
+    "spotlight": "Gemma 3 27B IT is a open-control candidate for open vision, edge assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "meta-llama-3-70b-instruct",
+    "name": "Llama 3 70B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-04-18",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 70.0,
+    "context_window_tokens": 8000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 720,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 74.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 77.0,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 75.0,
+    "efficiency_index": 86.0,
+    "freshness_index": 40.0,
+    "trust_index": 83.0,
+    "value_score": 86.0,
+    "best_for": [
+      "open chat",
+      "fine-tuning",
+      "general assistants"
+    ],
+    "spotlight": "Llama 3 70B Instruct is a open-control candidate for open chat, fine-tuning.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-4-1-nano",
+    "name": "GPT-4.1 Nano",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2025-04-14",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.1,
+    "output_price_per_million": 0.4,
+    "median_latency_ms": 420,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 79.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 89.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 73.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 70.0,
+    "trust_index": 88.0,
+    "value_score": 97.0,
+    "best_for": [
+      "classification",
+      "routing",
+      "cheap extraction"
+    ],
+    "spotlight": "GPT-4.1 Nano is a hosted API candidate for classification, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemini-1-5-flash",
+    "name": "Gemini 1.5 Flash",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2024-05-14",
+    "modality": "text+vision+audio",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.075,
+    "output_price_per_million": 0.3,
+    "median_latency_ms": 430,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 87.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 74.9,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 42.0,
+    "trust_index": 85.0,
+    "value_score": 94.0,
+    "best_for": [
+      "cheap long context",
+      "fast extraction",
+      "multimodal support"
+    ],
+    "spotlight": "Gemini 1.5 Flash is a hosted API candidate for cheap long context, fast extraction.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "cohere-command-r",
+    "name": "Command R",
+    "provider": "Cohere",
+    "family": "Command",
+    "release_date": "2024-03-11",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.5,
+    "output_price_per_million": 1.5,
+    "median_latency_ms": 720,
+    "arena_rank": null,
+    "capability_tags": [
+      "agentic",
+      "long-context",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 83.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 90.0,
+    "freshness_index": 39.0,
+    "trust_index": 82.0,
+    "value_score": 88.0,
+    "best_for": [
+      "RAG support",
+      "search assistants",
+      "enterprise chat"
+    ],
+    "spotlight": "Command R is a hosted API candidate for RAG support, search assistants.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "baichuan-baichuan4",
+    "name": "Baichuan4",
+    "provider": "Baichuan",
+    "family": "Baichuan",
+    "release_date": "2024-01-29",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 980,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 68.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 74.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 72.7,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 76.0,
+    "freshness_index": 34.0,
+    "trust_index": 70.0,
+    "value_score": 74.0,
+    "best_for": [
+      "Chinese assistants",
+      "general reasoning",
+      "domain chat"
+    ],
+    "spotlight": "Baichuan4 is a hosted API candidate for Chinese assistants, general reasoning.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "tencent-hunyuan-turbo",
+    "name": "Hunyuan Turbo",
+    "provider": "Tencent",
+    "family": "Hunyuan",
+    "release_date": "2024-09-05",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 256000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 720,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.1,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 50.0,
+    "trust_index": 72.0,
+    "value_score": 85.0,
+    "best_for": [
+      "Chinese enterprise apps",
+      "long documents",
+      "support automation"
+    ],
+    "spotlight": "Hunyuan Turbo is a hosted API candidate for Chinese enterprise apps, long documents.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "qwen-qwen3-14b",
+    "name": "Qwen3 14B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-04-28",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 14.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.08,
+    "output_price_per_million": 0.3,
+    "median_latency_ms": 300,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 77.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 88.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 76.7,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 76.0,
+    "trust_index": 80.0,
+    "value_score": 95.0,
+    "best_for": [
+      "edge coding",
+      "private chat",
+      "classification"
+    ],
+    "spotlight": "Qwen3 14B is a open-control candidate for edge coding, private chat.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "databricks-dbrx-instruct",
+    "name": "DBRX Instruct",
+    "provider": "Databricks",
+    "family": "DBRX",
+    "release_date": "2024-03-27",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 132.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 940,
+    "arena_rank": null,
+    "capability_tags": [
+      "reasoning",
+      "coding",
+      "open-weight"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 76.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 73.1,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 72.0,
+    "efficiency_index": 78.0,
+    "freshness_index": 38.0,
+    "trust_index": 80.0,
+    "value_score": 78.0,
+    "best_for": [
+      "enterprise open stacks",
+      "fine-tuning",
+      "analytics assistants"
+    ],
+    "spotlight": "DBRX Instruct is a open-control candidate for enterprise open stacks, fine-tuning.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "anthropic-claude-3-haiku",
+    "name": "Claude 3 Haiku",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "release_date": "2024-03-13",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 200000,
+    "input_price_per_million": 0.25,
+    "output_price_per_million": 1.25,
+    "median_latency_ms": 480,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 73.5,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 70.0,
+    "efficiency_index": 94.0,
+    "freshness_index": 38.0,
+    "trust_index": 86.0,
+    "value_score": 89.0,
+    "best_for": [
+      "fast extraction",
+      "support triage",
+      "lightweight vision"
+    ],
+    "spotlight": "Claude 3 Haiku is a hosted API candidate for fast extraction, support triage.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "amazon-nova-lite",
+    "name": "Nova Lite",
+    "provider": "Amazon",
+    "family": "Nova",
+    "release_date": "2024-12-03",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 300000,
+    "input_price_per_million": 0.06,
+    "output_price_per_million": 0.24,
+    "median_latency_ms": 430,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 88.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 72.6,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 70.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 58.0,
+    "trust_index": 82.0,
+    "value_score": 96.0,
+    "best_for": [
+      "cheap vision",
+      "support automation",
+      "AWS routing"
+    ],
+    "spotlight": "Nova Lite is a hosted API candidate for cheap vision, support automation.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "reka-flash",
+    "name": "Reka Flash",
+    "provider": "Reka",
+    "family": "Reka",
+    "release_date": "2024-04-15",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 640,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 70.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 70.7,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 70.0,
+    "efficiency_index": 89.0,
+    "freshness_index": 40.0,
+    "trust_index": 73.0,
+    "value_score": 84.0,
+    "best_for": [
+      "fast multimodal UX",
+      "summaries",
+      "prototype assistants"
+    ],
+    "spotlight": "Reka Flash is a hosted API candidate for fast multimodal UX, summaries.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "zhipu-glm-4-air",
+    "name": "GLM-4-Air",
+    "provider": "Zhipu AI",
+    "family": "GLM",
+    "release_date": "2024-09-05",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 560,
+    "arena_rank": null,
+    "capability_tags": [
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.0,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 83.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 69.0,
+    "efficiency_index": 92.0,
+    "freshness_index": 50.0,
+    "trust_index": 72.0,
+    "value_score": 88.0,
+    "best_for": [
+      "support automation",
+      "routing",
+      "cheap summaries"
+    ],
+    "spotlight": "GLM-4-Air is a hosted API candidate for support automation, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemma-3-12b-it",
+    "name": "Gemma 3 12B IT",
+    "provider": "Google",
+    "family": "Gemma",
+    "release_date": "2025-03-12",
+    "modality": "text+vision",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 12.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 310,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 75.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 71.6,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 69.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 69.0,
+    "trust_index": 81.0,
+    "value_score": 93.0,
+    "best_for": [
+      "edge vision",
+      "routing",
+      "small private apps"
+    ],
+    "spotlight": "Gemma 3 12B IT is a open-control candidate for edge vision, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-mixtral-8x7b",
+    "name": "Mixtral 8x7B",
+    "provider": "Mistral AI",
+    "family": "Mixtral",
+    "release_date": "2023-12-11",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 46.7,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 69.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 80.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 69.0,
+    "efficiency_index": 88.0,
+    "freshness_index": 30.0,
+    "trust_index": 80.0,
+    "value_score": 83.0,
+    "best_for": [
+      "open chat",
+      "cheap inference",
+      "fine-tuning"
+    ],
+    "spotlight": "Mixtral 8x7B is a open-control candidate for open chat, cheap inference.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "ai21-jamba-1-5-mini",
+    "name": "Jamba 1.5 Mini",
+    "provider": "AI21 Labs",
+    "family": "Jamba",
+    "release_date": "2024-08-22",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 256000,
+    "input_price_per_million": 0.2,
+    "output_price_per_million": 0.4,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 68.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 47.0,
+    "trust_index": 77.0,
+    "value_score": 91.0,
+    "best_for": [
+      "low-cost long context",
+      "summaries",
+      "support automation"
+    ],
+    "spotlight": "Jamba 1.5 Mini is a hosted API candidate for low-cost long context, summaries.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "google-gemma-2-27b-it",
+    "name": "Gemma 2 27B IT",
+    "provider": "Google",
+    "family": "Gemma",
+    "release_date": "2024-06-27",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 27.0,
+    "context_window_tokens": 8000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 420,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 68.0,
+    "efficiency_index": 92.0,
+    "freshness_index": 45.0,
+    "trust_index": 81.0,
+    "value_score": 88.0,
+    "best_for": [
+      "local chat",
+      "classification",
+      "fine-tuning"
+    ],
+    "spotlight": "Gemma 2 27B IT is a open-control candidate for local chat, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "allenai-olmo-2-32b",
+    "name": "OLMo 2 32B",
+    "provider": "AllenAI",
+    "family": "OLMo",
+    "release_date": "2024-11-26",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 32.0,
+    "context_window_tokens": 4000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.2,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 79.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 68.0,
+    "efficiency_index": 86.0,
+    "freshness_index": 57.0,
+    "trust_index": 82.0,
+    "value_score": 84.0,
+    "best_for": [
+      "open research",
+      "transparent training",
+      "fine-tuning"
+    ],
+    "spotlight": "OLMo 2 32B is a open-control candidate for open research, transparent training.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-ministral-8b",
+    "name": "Ministral 8B",
+    "provider": "Mistral AI",
+    "family": "Ministral",
+    "release_date": "2024-10-16",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 8.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.1,
+    "output_price_per_million": 0.3,
+    "median_latency_ms": 320,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 53.0,
+    "trust_index": 78.0,
+    "value_score": 93.0,
+    "best_for": [
+      "edge assistants",
+      "classification",
+      "private extraction"
+    ],
+    "spotlight": "Ministral 8B is a open-control candidate for edge assistants, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "cohere-command-r7b",
+    "name": "Command R7B",
+    "provider": "Cohere",
+    "family": "Command",
+    "release_date": "2024-12-12",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 7.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.15,
+    "output_price_per_million": 0.45,
+    "median_latency_ms": 360,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.3,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 58.0,
+    "trust_index": 80.0,
+    "value_score": 92.0,
+    "best_for": [
+      "RAG edge cases",
+      "private search",
+      "small-model baselines"
+    ],
+    "spotlight": "Command R7B is a open-control candidate for RAG edge cases, private search.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "perplexity-sonar-small",
+    "name": "Sonar Small",
+    "provider": "Perplexity",
+    "family": "Sonar",
+    "release_date": "2025-01-21",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.2,
+    "output_price_per_million": 0.2,
+    "median_latency_ms": 520,
+    "arena_rank": null,
+    "capability_tags": [
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 83.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 94.0,
+    "freshness_index": 63.0,
+    "trust_index": 76.0,
+    "value_score": 90.0,
+    "best_for": [
+      "fast search",
+      "light research",
+      "routing"
+    ],
+    "spotlight": "Sonar Small is a hosted API candidate for fast search, light research.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "qwen-qwen3-8b",
+    "name": "Qwen3 8B",
+    "provider": "Alibaba",
+    "family": "Qwen",
+    "release_date": "2025-04-28",
+    "modality": "text",
+    "access": "api+weights",
+    "license_family": "open-weight",
+    "parameters_b": 8.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 220,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 74.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 76.0,
+    "trust_index": 80.0,
+    "value_score": 94.0,
+    "best_for": [
+      "edge inference",
+      "routing",
+      "lightweight assistants"
+    ],
+    "spotlight": "Qwen3 8B is a open-control candidate for edge inference, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-nemo-12b",
+    "name": "Mistral Nemo 12B",
+    "provider": "Mistral AI",
+    "family": "Mistral",
+    "release_date": "2024-07-18",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 12.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 310,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 70.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 96.0,
+    "freshness_index": 47.0,
+    "trust_index": 80.0,
+    "value_score": 90.0,
+    "best_for": [
+      "local RAG",
+      "edge chat",
+      "multilingual assistants"
+    ],
+    "spotlight": "Mistral Nemo 12B is a open-control candidate for local RAG, edge chat.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "microsoft-phi-4-multimodal",
+    "name": "Phi-4 Multimodal",
+    "provider": "Microsoft",
+    "family": "Phi",
+    "release_date": "2025-02-26",
+    "modality": "text+vision+audio",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 5.6,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 220,
+    "arena_rank": null,
+    "capability_tags": [
+      "multimodal",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 73.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Multimodal fit",
+        "category": "multimodal",
+        "score": 69.5,
+        "max_score": 100.0,
+        "source": "Seeded multimodal rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 66.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 66.0,
+    "trust_index": 82.0,
+    "value_score": 94.0,
+    "best_for": [
+      "edge multimodal",
+      "audio/vision prototypes",
+      "private assistants"
+    ],
+    "spotlight": "Phi-4 Multimodal is a open-control candidate for edge multimodal, audio/vision prototypes.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "google-gemini-1-5-flash-8b",
+    "name": "Gemini 1.5 Flash-8B",
+    "provider": "Google",
+    "family": "Gemini",
+    "release_date": "2024-10-03",
+    "modality": "text+vision",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": 8.0,
+    "context_window_tokens": 1000000,
+    "input_price_per_million": 0.0375,
+    "output_price_per_million": 0.15,
+    "median_latency_ms": 310,
+    "arena_rank": null,
+    "capability_tags": [
+      "long-context",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.3,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 65.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 48.0,
+    "trust_index": 84.0,
+    "value_score": 95.0,
+    "best_for": [
+      "classification",
+      "routing",
+      "bulk extraction"
+    ],
+    "spotlight": "Gemini 1.5 Flash-8B is a hosted API candidate for classification, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "microsoft-phi-4-mini",
+    "name": "Phi-4 Mini",
+    "provider": "Microsoft",
+    "family": "Phi",
+    "release_date": "2025-02-26",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 3.8,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 150,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 72.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 85.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 70.3,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 64.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 66.0,
+    "trust_index": 82.0,
+    "value_score": 94.0,
+    "best_for": [
+      "edge agents",
+      "mobile inference",
+      "cheap coding"
+    ],
+    "spotlight": "Phi-4 Mini is a open-control candidate for edge agents, mobile inference.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "amazon-nova-micro",
+    "name": "Nova Micro",
+    "provider": "Amazon",
+    "family": "Nova",
+    "release_date": "2024-12-03",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 128000,
+    "input_price_per_million": 0.035,
+    "output_price_per_million": 0.14,
+    "median_latency_ms": 280,
+    "arena_rank": null,
+    "capability_tags": [
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 71.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 86.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 63.0,
+    "efficiency_index": 99.0,
+    "freshness_index": 58.0,
+    "trust_index": 82.0,
+    "value_score": 96.0,
+    "best_for": [
+      "classification",
+      "routing",
+      "cheap extraction"
+    ],
+    "spotlight": "Nova Micro is a hosted API candidate for classification, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "tii-falcon-3-10b",
+    "name": "Falcon 3 10B",
+    "provider": "TII",
+    "family": "Falcon",
+    "release_date": "2024-12-17",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 10.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 260,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 69.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 63.0,
+    "efficiency_index": 95.0,
+    "freshness_index": 59.0,
+    "trust_index": 78.0,
+    "value_score": 88.0,
+    "best_for": [
+      "edge assistants",
+      "Arabic/English apps",
+      "classification"
+    ],
+    "spotlight": "Falcon 3 10B is a open-control candidate for edge assistants, Arabic/English apps.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "openai-gpt-3-5-turbo",
+    "name": "GPT-3.5 Turbo",
+    "provider": "OpenAI",
+    "family": "GPT",
+    "release_date": "2023-03-01",
+    "modality": "text",
+    "access": "api",
+    "license_family": "closed",
+    "parameters_b": null,
+    "context_window_tokens": 16000,
+    "input_price_per_million": 0.5,
+    "output_price_per_million": 1.5,
+    "median_latency_ms": 470,
+    "arena_rank": null,
+    "capability_tags": [
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 65.6,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 78.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 62.0,
+    "efficiency_index": 92.0,
+    "freshness_index": 25.0,
+    "trust_index": 86.0,
+    "value_score": 80.0,
+    "best_for": [
+      "legacy chatbots",
+      "simple drafting",
+      "classification"
+    ],
+    "spotlight": "GPT-3.5 Turbo is a hosted API candidate for legacy chatbots, simple drafting.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings"
+    ]
+  },
+  {
+    "id": "meta-llama-3-1-8b-instruct",
+    "name": "Llama 3.1 8B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-07-23",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 8.0,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 250,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 69.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 84.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 62.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 47.0,
+    "trust_index": 83.0,
+    "value_score": 92.0,
+    "best_for": [
+      "edge chat",
+      "classification",
+      "private routing"
+    ],
+    "spotlight": "Llama 3.1 8B Instruct is a open-control candidate for edge chat, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "google-codegemma-7b-it",
+    "name": "CodeGemma 7B IT",
+    "provider": "Google",
+    "family": "Gemma",
+    "release_date": "2024-04-09",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 7.0,
+    "context_window_tokens": 8000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 230,
+    "arena_rank": null,
+    "capability_tags": [
+      "coding",
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 67.4,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Coding fit",
+        "category": "coding",
+        "score": 68.1,
+        "max_score": 100.0,
+        "source": "Seeded coding rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 62.0,
+    "efficiency_index": 96.0,
+    "freshness_index": 39.0,
+    "trust_index": 81.0,
+    "value_score": 87.0,
+    "best_for": [
+      "local code completion",
+      "edge coding",
+      "fine-tuning"
+    ],
+    "spotlight": "CodeGemma 7B IT is a open-control candidate for local code completion, edge coding.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "microsoft-phi-3-5-mini",
+    "name": "Phi-3.5 Mini",
+    "provider": "Microsoft",
+    "family": "Phi",
+    "release_date": "2024-08-20",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 3.8,
+    "context_window_tokens": 128000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 140,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 67.9,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 60.0,
+    "efficiency_index": 98.0,
+    "freshness_index": 48.0,
+    "trust_index": 82.0,
+    "value_score": 90.0,
+    "best_for": [
+      "edge assistants",
+      "classification",
+      "routing"
+    ],
+    "spotlight": "Phi-3.5 Mini is a open-control candidate for edge assistants, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "meta-llama-3-8b-instruct",
+    "name": "Llama 3 8B Instruct",
+    "provider": "Meta",
+    "family": "Llama",
+    "release_date": "2024-04-18",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 8.0,
+    "context_window_tokens": 8000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 210,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 65.7,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 81.0,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 58.0,
+    "efficiency_index": 97.0,
+    "freshness_index": 40.0,
+    "trust_index": 82.0,
+    "value_score": 88.0,
+    "best_for": [
+      "edge baselines",
+      "classification",
+      "chat prototypes"
+    ],
+    "spotlight": "Llama 3 8B Instruct is a open-control candidate for edge baselines, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "mistral-mistral-7b",
+    "name": "Mistral 7B",
+    "provider": "Mistral AI",
+    "family": "Mistral",
+    "release_date": "2023-09-27",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 7.0,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 210,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 62.8,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 78.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 58.0,
+    "efficiency_index": 96.0,
+    "freshness_index": 25.0,
+    "trust_index": 80.0,
+    "value_score": 82.0,
+    "best_for": [
+      "edge baselines",
+      "classification",
+      "local chat"
+    ],
+    "spotlight": "Mistral 7B is a open-control candidate for edge baselines, classification.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  },
+  {
+    "id": "liquid-lfm2-1-2b",
+    "name": "LFM2 1.2B",
+    "provider": "Liquid AI",
+    "family": "LFM",
+    "release_date": "2025-06-10",
+    "modality": "text",
+    "access": "weights",
+    "license_family": "open-weight",
+    "parameters_b": 1.2,
+    "context_window_tokens": 32000,
+    "input_price_per_million": null,
+    "output_price_per_million": null,
+    "median_latency_ms": 95,
+    "arena_rank": null,
+    "capability_tags": [
+      "open-weight",
+      "low-latency",
+      "cost-efficient"
+    ],
+    "benchmark_scores": [
+      {
+        "name": "Catalog quality index",
+        "category": "aggregate",
+        "score": 68.5,
+        "max_score": 100.0,
+        "source": "Seeded catalog rubric",
+        "rank": null,
+        "verified": false
+      },
+      {
+        "name": "Product-fit rubric",
+        "category": "product-fit",
+        "score": 82.7,
+        "max_score": 100.0,
+        "source": "Internal fit rubric",
+        "rank": null,
+        "verified": false
+      }
+    ],
+    "performance_index": 56.0,
+    "efficiency_index": 100.0,
+    "freshness_index": 82.0,
+    "trust_index": 76.0,
+    "value_score": 92.0,
+    "best_for": [
+      "tiny edge inference",
+      "routing",
+      "ultra-fast classification"
+    ],
+    "spotlight": "LFM2 1.2B is a open-control candidate for tiny edge inference, routing.",
+    "source_urls": [
+      "https://artificialanalysis.ai/models",
+      "https://openrouter.ai/rankings",
+      "https://huggingface.co/models"
+    ]
+  }
+]
